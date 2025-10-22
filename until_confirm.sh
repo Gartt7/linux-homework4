@@ -4,3 +4,5 @@ until [ "$RESPONSE" = "YES" ] || [ "$RESPONSE" = "Yes" ] || [ "$RESPONSE" = "yes
     echo "Type YES to continue:"
     read RESPONSE
 done
+
+echo "Confirmation received. Proceeding..."
